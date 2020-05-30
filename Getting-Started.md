@@ -155,8 +155,9 @@ Here we will put together the necessary components to make the vehicle pawn work
                         <!-- Health Labels -->
 			<healthLabel_Healthy>Operational</healthLabel_Healthy>
 			<healthLabel_Injured>Needs Repairs</healthLabel_Injured>
+                        <!-- should never get to these two unless you allow the vehicle to be downed -->
 			<healthLabel_Immobile>Inoperable</healthLabel_Immobile>
-			<healthLabel_Dead>Sunken</healthLabel_Dead>
+			<healthLabel_Dead>Broken Down</healthLabel_Dead>
 			
 
                         <!-- For those that don't want diagonal rotation when moving diagonally -->
