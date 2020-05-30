@@ -176,15 +176,29 @@ Here we will put together the necessary components to make the vehicle pawn work
                                         <!-- Label shown in ITab -->
 					<label>Driver</label> 
                                         <!-- What it unlocks -->
+                                        <!-- 
+                                         None, Cannon, Turret, Movement 
+                                         Note: If you choose Cannon, you will need to include the attachableKey's from
+                                               whichever cannon(s) is being unlocked
+                                        -->
 					<handlingType>Movement</handlingType> 
 					<slots>1</slots> <!-- Total slots -->
                                         <!-- How many it takes to unlock the handlingType -->
 					<slotsToOperate>1</slotsToOperate> 
 				</li>
+                                 <li>
+					<label>ExampleCannon</label>
+					<handlingType>Cannon</handlingType>
+					<slotsToOperate>1</slotsToOperate>
+                                        <slots>1</slots>
+                                        <cannonIDs>
+                                              <li>exampleCannon</li>
+                                        </cannonIDs>
+				</li>
 				<li>
 					<label>Passenger</label>
 					<handlingType>None</handlingType>
-					<slots>1</slots>
+					<slots>3</slots>
 				</li>
 			</roles>
 		</li>
