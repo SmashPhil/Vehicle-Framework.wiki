@@ -56,6 +56,76 @@ Generally speaking, you'll also want the size and draw size to be the same as yo
 
 ## Vehicle Pawn
 
+This part is fairly straight forward, you're going to create the PawnKindDef and BodyDef parts that are normal for each pawn
+
+```xml
+<PawnKindDef>
+	<defName></defName>
+	<label></label>
+	<defaultFactionType>PlayerColony</defaultFactionType>
+	<aiAvoidCover>false</aiAvoidCover>
+	<destroyGearOnDrop>true</destroyGearOnDrop>
+	<race>VehicleDefName</race> <!-- The defName of your Vehicle ThingDef (down below) goes here -->
+	<backstoryCategories></backstoryCategories>
+	<combatPower></combatPower> <!-- This is used for raids, so keep balance in mind with this one -->
+	<lifeStages>
+		<li>
+			<bodyGraphicData>
+				<texPath></texPath> <!-- should be same texpath as the buildable -->
+                                <!-- 
+                                I recommend using this custom graphic class, so you can explicitly say what textures
+                                are to be used for each diagonal direction of travel. If you use Graphic_Multi, the vehicle
+                                will use East and West for diagonal travel. The suffixes for the 8 textures are:
+                                _north, _east, _south, _west, _northEast, _southEast, _southWest, _northWest. It is also 
+                                important you face the diagonal textures east / west as they will be rotated 45 degrees  
+                                in the game. Look at the Tank vehicle for an example.
+                                -->
+				<graphicClass>Vehicles.Graphic_OmniDirectional</graphicClass>
+				<drawSize></drawSize>
+				<shaderType>CutoutComplex</shaderType>
+				<color></color> <!-- Vehicles can have masks -->
+				<shadowData>
+					<volume>(0.4,0.1,0.4)</volume>
+				</shadowData>
+			</bodyGraphicData>
+		</li>
+	</lifeStages>
+</PawnKindDef>
+
+<BodyPartDef>
+	<defName>test_Body</defName>
+	<label></label>
+	<hitPoints></hitPoints>
+	<skinCovered>false</skinCovered>
+	<solid>true</solid>
+	<bleedRate>0</bleedRate>
+	<alive>false</alive>
+	<frostbiteVulnerability>0.01</frostbiteVulnerability> <!-- required to have some frostbite vulnerability -->
+	<tags>
+		<li>MovingLimbCore</li>
+	</tags>
+</BodyPartDef>
+
+<BodyDef>
+	<defName>test_Body</defName>
+	<label></label>
+	<corePart>
+		<def>dreadnought_Body</def>
+		<height></height>
+		<depth></depth>
+		<groups>
+			<li></li>
+		</groups>
+		<parts>
+			<li>
+				<def></def>
+				<coverage></coverage>
+			</li>
+		</parts>
+	</corePart>
+</BodyDef>
+```
+
 ## Vehicle ThingDef
 Here we will put together the necessary components to make the vehicle pawn work properly. The basic set up is as follows.
 
