@@ -24,13 +24,13 @@ A small addition to the fueled travel CompProperty is the ability to generate mo
 
 motesGenerated fields:
 ```csharp
-        public float xOffset; //Offset from pawn's 0,0 position
-        public float zOffset; //Offset from pawn's 0,0 position
-        public int numTimesSpawned; //Number of times it is spawned per TicksToSpawnMote interval
+public float xOffset; //Offset from pawn's 0,0 position
+public float zOffset; //Offset from pawn's 0,0 position
+public int numTimesSpawned; //Number of times it is spawned per TicksToSpawnMote interval
 
-        public bool windAffected; //Whether or not it is given velocity based on the map's wind vector
-        public float moteThrownSpeed; //How fast it is thrown if given angle vector from wind or predeterminedAngleVector
-        public float? predeterminedAngleVector; //strict angle to throw mote (eg. exhaust on cars)
+public bool windAffected; //Whether or not it is given velocity based on the map's wind vector
+public float moteThrownSpeed; //How fast it is thrown if given angle vector from wind or predeterminedAngleVector
+public float? predeterminedAngleVector; //strict angle to throw mote (eg. exhaust on cars)
 ```
 
 example:
