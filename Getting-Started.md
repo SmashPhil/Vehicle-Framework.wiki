@@ -1,6 +1,6 @@
 So what makes a vehicle, a **vehicle**.
 
-It all boils down to 3 things. The Buildable, the Vehicle CompProperty, and the VehiclePawn.
+It all boils down to 3 things. The Buildable, the Vehicle ThingDef, and the Vehicle Pawn.
 
 # Buildable
 
@@ -49,3 +49,142 @@ I've pasted below the essentials for what you'll want to include.
 The first required component is the modExtension `Vehicles.SpawnThingBuilt`. This will spawn the related **PawnKindDef** of your vehicle, as well as give you the option to play a SoundDef upon completion. The sound is optional.
 
 The second component is _technically_ optional, but I highly recommend it. The comp class `Vehicles.CompProperties_SavePawnReference` will save your vehicle pawn upon death so that upon repairing the vehicle, it spawns the <ins>same exact version of the pawn when it died.</ins> Why is this important? Well if you want to include upgrades to your vehicle, are you going to want the vehicle to be a fresh build or retain these upgrades? Same thing applies to the naming of the vehicle.
+
+Generally speaking, you'll also want the size and draw size to be the same as your Vehicle PawnKindDef and ThingDef if you're also going to be using the same texture for the buildable and vehicle.
+
+## Vehicle Pawn
+
+## Vehicle ThingDef
+Here we will put together the necessary components to make the vehicle pawn work properly. The basic set up is as follows.
+
+```xml
+<ThingDef ParentName="BaseVehiclePawn">
+	<defName>VehicleDefName</defName>
+	<label></label>
+	<description></description>
+		
+	<statBases>
+		<MoveSpeed></MoveSpeed> <!-- Default movement speed -->
+		<Mass></Mass>
+		<MarketValue></MarketValue>
+		<Flammability>0</Flammability>
+	</statBases>
+		
+	<size></size>
+
+	<race>
+		<thinkTreeMain>VehicleThinkTree_Simple</thinkTreeMain>
+		<thinkTreeConstant>VehicleThinkTree_SimpleConstant</thinkTreeConstant>
+		<intelligence>ToolUser</intelligence>
+		<fleshType>MetalVehicle</fleshType> <!-- Can also use WoodVehicle and SpacerVehicle -->
+		<needsRest>false</needsRest>
+		<hasGenders>false</hasGenders>
+		<foodType>None</foodType>
+
+		<body>test_Body</body>
+		<baseBodySize>1.0</baseBodySize>
+		<baseHealthScale>1.0</baseHealthScale>
+		<lifeStageAges>
+			<li>
+				<def>MechanoidFullyFormed</def>
+				<minAge>0</minAge>
+				<soundWounded></soundWounded>
+				<soundDeath></soundDeath>
+			</li>
+		</lifeStageAges>
+	</race>
+
+	<comps>	
+		<li Class = "Vehicles.CompProperties_Vehicle">
+			<downable>false</downable> <!-- Will down the pawn instead of spawning the buildable -->
+			<movesWhenDowned>false</movesWhenDowned> <!-- wiggles like an animal if downable -->
+			<ticksBetweenRepair>250</ticksBetweenRepair> <!-- How many ticks each repair point takes -->
+                        <nameable>true</nameable> <!-- Prompt / Allow player to name their vehicle -->
+                        
+                        <!-- Offset the selection brackets for when your vehicle is not exactly centered 
+                        eg. the galleon needed this due to the way its texture was set up. A properly aligned
+                        texture makes this not needed.
+                        -->
+                        <hitboxOffsetX>0.0</hitboxOffsetX>
+			<hitboxOffsetZ>0.0</hitboxOffsetZ>
+
+                        <!-- Boats Only -->
+                        <wakeMultiplier>1.6</wakeMultiplier> <!-- Size of waves -->
+			<wakeSpeed>1.6</wakeSpeed> <!-- Speed of waves -->
+	         	<riverTraversability>HugeRiver</riverTraversability> <!-- Smallest allowed river -->
+                        <fishing>false</fishing> <!-- Fishing capable? true / false -->
+
+                        <!-- Restrictions on Vehicle Movement permissions -->
+                        <!-- NotAllowed, DriverNeeded, NoDriverNeeded -->
+                        <vehicleMovementPermissions>DriverNeeded</vehicleMovementPermissions>
+
+                        <!-- Vehicle's source of power. Used for needs tracker and misc. mechanics -->
+                        <!-- Manual, WindPowered, Steam, Fuel, Nuclear, Archotech -->
+			<vehiclePowerType>Fuel</vehiclePowerType> 
+
+                        <!-- Categories for raids and events -->
+                        <!-- Misc, Transport, Trader, Combat, Hybrid -->
+			<vehicleCategory>Misc</vehicleCategory>
+
+                        <!-- Vehicle's Tech level. Used again for raids and events -->
+                        <!-- Undefined, Animal, Neolithic, Medieval, Industrial, Spacer, Ultra, Archotech -->
+			<vehicleTech>Industrial</vehicleTech>
+
+                        <!-- Type of Vehicle -->
+                        <!-- Sea, Land -->
+			<vehicleType>Land</vehicleType>
+			
+			<!-- Buildable defName -->
+			<buildDef></buildDef>
+			
+			<!-- Base stats -->
+			<armor>1</armor> <!-- Default armor points of vehicle -->
+			<cargoCapacity>200</cargoCapacity> <!-- Carry weight for vehicles -->
+			<visibility></visibility> <!-- weight for being seen when traveling, specific to vehicles -->
+
+                        <!-- Optional if you want to override these specific default values -->
+                        <!-- Don't include this if you are fine with using the default values -->
+                        <vehicleDamageMultipliers>
+                             <meleeDamageMultiplier>0.01</meleeDamageMultiplier>
+                             <rangedDamageMultiplier>0.1</rangedDamageMultiplier>
+                             <explosiveDamageMultiplier>10</explosiveDamageMultiplier>
+                        </vehicleDamageMultipliers>
+
+                        <!-- Health Labels -->
+			<healthLabel_Healthy>Operational</healthLabel_Healthy>
+			<healthLabel_Injured>Needs Repairs</healthLabel_Injured>
+			<healthLabel_Immobile>Inoperable</healthLabel_Immobile>
+			<healthLabel_Dead>Sunken</healthLabel_Dead>
+			
+
+                        <!-- For those that don't want diagonal rotation when moving diagonally -->
+                        <diagonalRotation>true</diagonalRotation> <!-- true / false -->
+
+                        <!-- Targeted by manhunter animals -->
+                        <manhunterTargetsVehicle>false</manhunterTargetsVehicle> <!-- true / false -->
+
+                        <!-- Icon displayed in caravan screen -->
+                        <iconTexPath>"UI/DefaultVehicleIcon"</iconTexPath>
+
+                        <!-- Available roles inside the vehicle. -->
+                        <!-- These are just examples, you'll want to add your own. These are not optional -->	
+			<roles>
+				<li>
+                                        <!-- Label shown in ITab -->
+					<label>Driver</label> 
+                                        <!-- What it unlocks -->
+					<handlingType>Movement</handlingType> 
+					<slots>1</slots> <!-- Total slots -->
+                                        <!-- How many it takes to unlock the handlingType -->
+					<slotsToOperate>1</slotsToOperate> 
+				</li>
+				<li>
+					<label>Passenger</label>
+					<handlingType>None</handlingType>
+					<slots>1</slots>
+				</li>
+			</roles>
+		</li>
+        </comps>
+</ThingDef>
+```
