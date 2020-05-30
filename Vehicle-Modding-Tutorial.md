@@ -6,7 +6,7 @@ Let's get started. Firstly, you need to know how to make a basic XML mod if you'
 
 Otherwise we can continue.
 
-The first thing you need to understand about these Vehicles is that they have many different components, with a good handful of them being optional. On top of this you will have both a buildable version of the vehicle, as well as the Pawn of the vehicle. This allows the vehicle to be built while still being able to move, caravan, and have health + rendering.
+The first thing you need to understand about these Vehicles is that they have many different components, with a good handful of them being optional. On top of this you will have both a buildable version of the vehicle, as well as the Pawn of the vehicle. This allows the vehicle to be built while still being able to move, caravan, and have health + rendering. This also means that when a vehicle is built or is repaired to 100% health after being destroyed, it will spawn the Pawn of the vehicle. Likewise when the vehicle's health reaches 0 it will be despawned and spawn the building version of the vehicle.
 
 _So these vehicles are like animals? They can be butchered and stuff?_ 
 
