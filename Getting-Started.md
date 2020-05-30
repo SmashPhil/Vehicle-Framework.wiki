@@ -1,6 +1,6 @@
 So what makes a vehicle, a **vehicle**.
 
-It all boils down to 3 things. The Buildable, the CompProperty, and the VehiclePawn.
+It all boils down to 3 things. The Buildable, the Vehicle CompProperty, and the VehiclePawn.
 
 # Buildable
 
