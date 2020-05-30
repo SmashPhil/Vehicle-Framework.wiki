@@ -1,6 +1,5 @@
   * [Modding Tutorial](https://github.com/SmashPhil/Vehicles/wiki/Vehicle-Modding-Tutorial)
-  * [Getting Started](https://github.com/SmashPhil/Vehicles/wiki/Getting-Started)
-  * [The Vehicle](https://github.com/SmashPhil/Vehicles/wiki/Creating-the-Vehicle)
+  * [The Vehicle](https://github.com/SmashPhil/Vehicles/wiki/Getting-Started)
   * [Addons](https://github.com/SmashPhil/Vehicles/wiki/Additional-Components)
 
 
