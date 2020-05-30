@@ -178,7 +178,7 @@ Here we will put together the necessary components to make the vehicle pawn work
                                         <!-- What it unlocks -->
                                         <!-- 
                                          None, Cannon, Turret, Movement 
-                                         Note: If you choose Cannon, you will need to include the attachableKey's from
+                                         Note: If you choose Cannon, you will need to include the attachableKey(s) from
                                                whichever cannon(s) is being unlocked
                                         -->
 					<handlingType>Movement</handlingType> 
