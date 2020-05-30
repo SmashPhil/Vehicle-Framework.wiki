@@ -110,7 +110,7 @@ This part is fairly straight forward, you're going to create the PawnKindDef and
 	<defName>test_Body</defName>
 	<label></label>
 	<corePart>
-		<def>dreadnought_Body</def>
+		<def></def>
 		<height></height>
 		<depth></depth>
 		<groups>
