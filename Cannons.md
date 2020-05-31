@@ -1,6 +1,6 @@
 What is likely the most notable part of this mod, is also fairly complicated... so this one you'll really need to pay attention to the details. 
 
-This is not like RimWorld's normal verb or weapon mechanics. Cannons are not only intertwined with your vehicle, but also with each other. Things like mounted MG's on the top of a Tank's main turret are possible through solely XML, and the only limit is how much work and imagination you want to put into it.
+This is not like RimWorld's normal verb or weapon mechanics. Cannons are not only intertwined with your vehicle, but also with each other. Things like mounted MG's on the top of a Tank's main turret are possible through solely XML here, and the only limit is how much work and imagination you want to put into it.
 
 Another thing that needs to be stated is that **just because you are making a cannon, does not mean you need to add the cannon directly.** You may allow cannons to be added through the upgrade tree. You will still need to include this CompProperties to your Vehicle ThingDef, but it does not need to be filled if the user will upgrade / purchase cannons later on. The cannons can be specified in the [Upgrade Tree](https://github.com/SmashPhil/Vehicles/wiki/Upgrade-Tree).
 
