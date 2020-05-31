@@ -115,4 +115,33 @@ The first thing we need to create is the CannonDef, which is a def including the
 Now I know this seems like a lot... but a good portion of these do not need to be included, or are only needed if another field is not used (like ammoAllowed and defaultProjectile). You also only need to do this once for each cannon, so there's also that.
 
 ## Cannon Handler
+The Cannon Handler is what drives the individual cannon's mechanics and firing / cooldown mechanics.   
+_Isn't that what the Comp class is for?_
+Yes and no. The CompCannons class handles the broad mechanics of every single cannon the vehicle currently has, whereas the cannon handler contains both information specific to this cannon, as well as the mechanics that are _only applied to this specific cannon_. Like rotation and cooldown time.  
 
+This is important to know because the CannonHandler _**is**_ the cannon. This right here is the cannon's class, so when you put this in your upgrade tree or your cannon list in the comp properties, you need to input these values each time.  
+
+```xml
+<cannonDef>turret50cal</cannonDef>
+<!-- Offset from the pawn's Position -->
+<cannonRenderLocation>(-.43, .38)</cannonRenderLocation>
+
+<!-- Offset from the turrets location. (useful for cannons that need to rotate at a different point (can be done through the texture as well -->
+<cannonRenderOffset>(0, 0)</cannonRenderOffset>
+
+<!-- draw size -->
+<cannonTurretDrawSize>(1, 1)</cannonTurretDrawSize>
+
+<!-- keep firing at a target until downed, dead, or destroyed -->
+<targetPersists>true</targetPersists>
+<!-- allow toggle of auto target for hostiles -->
+<autoTargeting>true</autoTargeting>
+<!-- allow manual targeting (adds gizmo if true -->
+<manualTargeting>false</manualTargeting>
+<!-- Cannot fire outside of these angles. [0:360] going counter clockwise -->
+<angleRestricted>(270,90)</angleRestricted>
+<!-- Vertical offset of the aiming pie texture (what shows when warming up to fire) -->
+<aimPieOffset/>
+<!-- draw layer for rendering cannons in a specific order. Important for cannons that overlap or are attached to another cannon -->
+<drawLayer>2</drawLayer>
+```
