@@ -123,14 +123,18 @@ This is important to know because the CannonHandler _**is**_ the cannon. This ri
 
 ```xml
 <cannonDef>turret50cal</cannonDef>
-<!-- Offset from the pawn's Position -->
-<cannonRenderLocation>(-.43, .38)</cannonRenderLocation>
 
+<!-- Offset from the vehicle's Position -->
+<cannonRenderLocation>(-.43, .38)</cannonRenderLocation>
 <!-- Offset from the turrets location. (useful for cannons that need to rotate at a different point (can be done through the texture as well -->
 <cannonRenderOffset>(0, 0)</cannonRenderOffset>
-
 <!-- draw size -->
 <cannonTurretDrawSize>(1, 1)</cannonTurretDrawSize>
+
+<!-- Base plate's draw size -->
+<baseCannonDrawSize>(1,1)</baseCannonDrawSize>
+<!-- Base plate's offset from vehicle's position -->
+<baseCannonRenderLocation></baseCannonRenderLocation>
 
 <!-- keep firing at a target until downed, dead, or destroyed -->
 <targetPersists>true</targetPersists>
@@ -140,8 +144,13 @@ This is important to know because the CannonHandler _**is**_ the cannon. This ri
 <manualTargeting>false</manualTargeting>
 <!-- Cannot fire outside of these angles. [0:360] going counter clockwise -->
 <angleRestricted>(270,90)</angleRestricted>
-<!-- Vertical offset of the aiming pie texture (what shows when warming up to fire) -->
-<aimPieOffset/>
+<!-- offset of the aiming pie texture (what shows when warming up to fire) -->
+<aimPieOffset>(0,0)</aimPieOffset>
 <!-- draw layer for rendering cannons in a specific order. Important for cannons that overlap or are attached to another cannon -->
-<drawLayer>2</drawLayer>
+<drawLayer>1</drawLayer> <!-- higher layers draw on top of lower layers -->
+
+<!-- default angle this cannon will spawn with [0:360] -->
+<defaultAngleRotated>0</defaultAngleRotated>
 ```
+
+And that's it! Your cannon is done and you can go in game to see your results. It's important to also test and make sure your cannon is exactly how you want it. Some of these things are just trial and error because the textures can be different sizes requiring different draw sizes or offsets.
