@@ -6,7 +6,7 @@ Before we start I need to point out that in the XML code blocks, anything that i
 
 # Buildable
 
-To start, you're going to want to make a new XML file and inherit the VehicleBase parent.
+To start, you're going to want to make a new XML file and inherit the VehicleBaseBuildable parent.
 I've pasted below the essentials for what you'll want to include. 
 
 ```xml
