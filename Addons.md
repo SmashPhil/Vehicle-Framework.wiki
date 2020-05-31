@@ -3,4 +3,4 @@ Because every vehicle type is generally unique and carries with it mechanics tha
 [Fueled Travel](https://github.com/SmashPhil/Vehicles/wiki/Fueled-Travel)  
 [Cannons](https://github.com/SmashPhil/Vehicles/wiki/Cannons)  
 [Upgrades](https://github.com/SmashPhil/Vehicles/wiki/Upgrade-Tree)  
-[Tank Tracks](https://github.com/SmashPhil/Vehicles/wiki/Vehicle-Tracks)  
+[Vehicle Tracks](https://github.com/SmashPhil/Vehicles/wiki/Vehicle-Tracks)  
