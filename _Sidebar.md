@@ -1,6 +1,6 @@
   * [Modding Tutorial](https://github.com/SmashPhil/Vehicles/wiki/Vehicle-Modding-Tutorial)
   * [The Vehicle](https://github.com/SmashPhil/Vehicles/wiki/Creating-the-Vehicle)
-  * [Addons](https://github.com/SmashPhil/Vehicles/wiki/Additional-Components)
+  * [Addons](https://github.com/SmashPhil/Vehicles/wiki/Addons)
     * [Fuel](https://github.com/SmashPhil/Vehicles/wiki/Fueled-Travel)
     * [Cannons](https://github.com/SmashPhil/Vehicles/wiki/Cannons)
     * [Upgrades](https://github.com/SmashPhil/Vehicles/wiki/Upgrade-Tree)
