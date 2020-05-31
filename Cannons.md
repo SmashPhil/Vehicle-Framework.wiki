@@ -115,8 +115,10 @@ The first thing we need to create is the CannonDef, which is a def including the
 Now I know this seems like a lot... but a good portion of these do not need to be included, or are only needed if another field is not used (like ammoAllowed and defaultProjectile). You also only need to do this once for each cannon type, so there's also that.
 
 ## Cannon Handler
-The Cannon Handler is what drives the individual cannon's mechanics and firing / cooldown mechanics.   
-_Isn't that what the Comp class is for?_  
+The Cannon Handler is what drives the individual cannon's mechanics and firing / cooldown mechanics. 
+  
+_Isn't that what the comp class is for?_  
+
 Yes and no. The CompCannons class handles the broad mechanics of every single cannon the vehicle currently has, whereas the cannon handler contains both information specific to this cannon, as well as the mechanics that are _only applied to this specific cannon_. Like rotation and cooldown time.  
 
 This is important to know because the CannonHandler _**is**_ the cannon. This right here is the cannon's class, so when you put this in your upgrade tree or your cannon list in the comp properties, you need to input these values each time.  
