@@ -140,7 +140,7 @@ Here we will put together the necessary components to make the vehicle pawn work
 		<MoveSpeed></MoveSpeed> <!-- Default movement speed -->
 		<Mass></Mass>
 		<MarketValue></MarketValue>
-		<Flammability>0</Flammability>
+		<Flammability></Flammability>
 	</statBases>
 		
 	<size></size>
@@ -149,16 +149,19 @@ Here we will put together the necessary components to make the vehicle pawn work
 		<thinkTreeMain>VehicleThinkTree_Simple</thinkTreeMain>
 		<thinkTreeConstant>VehicleThinkTree_SimpleConstant</thinkTreeConstant>
 		<intelligence>ToolUser</intelligence>
-		<fleshType>MetalVehicle</fleshType> <!-- Can also use WoodVehicle and SpacerVehicle -->
+		<fleshType></fleshType> <!-- MetalVehicle, WoodVehicle, SpacerVehicle (only affects damage displayed) -->
 		<needsRest>false</needsRest>
 		<hasGenders>false</hasGenders>
 		<foodType>None</foodType>
 
-		<body>test_Body</body>
-		<baseBodySize>1.0</baseBodySize>
-		<baseHealthScale>1.0</baseHealthScale>
+		<body></body>
+		<baseBodySize></baseBodySize>
+		<baseHealthScale></baseHealthScale>
 		<lifeStageAges>
 			<li>
+                                <!-- For this part you can just use MechanoidFullyFormed, which is actually just the 
+                                     default for any mechanoids because they do not grow. Same applies 
+                                     here, no need to make a custom one unless your vehicle is supposed to grow. -->
 				<def>MechanoidFullyFormed</def>
 				<minAge>0</minAge>
 				<soundWounded></soundWounded>
