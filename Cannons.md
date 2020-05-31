@@ -4,7 +4,7 @@ This is not like RimWorld's normal verb or weapon mechanics. Cannons are not onl
 
 Another thing that needs to be stated is that **just because you are making a cannon, does not mean you need to add the cannon directly.** You may allow cannons to be added through the upgrade tree. You will still need to include this CompProperties to your Vehicle ThingDef, but it does not need to be filled if the user will upgrade / purchase cannons later on. The cannons can be specified in the [Upgrade Tree](https://github.com/SmashPhil/Vehicles/wiki/Upgrade-Tree).
 
-If you're familiar with C# or want to look at the inner workings, feel free to take a look. These specific files are what make cannons work. 
+If you're familiar with C# or want to look at the inner workings, feel free to take a look. These specific files are what make cannons work.  
 [CompCannons](https://github.com/SmashPhil/Vehicles/blob/master/Source/RimShips/CompCannons.cs)  
 [CompProperties_Cannons](https://github.com/SmashPhil/Vehicles/blob/master/Source/RimShips/CompProperties_Cannons.cs)  
 [CannonDef](https://github.com/SmashPhil/Vehicles/blob/master/Source/RimShips/CannonDef.cs)  
