@@ -114,6 +114,8 @@ The first thing we need to create is the CannonDef, which is a def including the
 
 Now I know this seems like a lot... but a good portion of these do not need to be included, or are only needed if another field is not used (like ammoAllowed and defaultProjectile). You also only need to do this once for each cannon type, so there's also that.
 
+[How to animate your cannon](https://github.com/SmashPhil/Vehicles/wiki/Graphic_Animate)
+
 ## Cannon Handler
 The Cannon Handler is what drives the individual cannon's mechanics and firing / cooldown mechanics. 
   
@@ -157,6 +159,5 @@ This is important to know because the CannonHandler **is** the cannon. This righ
 <!-- draw layer for rendering cannons in a specific order. Important for cannons that overlap or are attached to another cannon -->
 <drawLayer>1</drawLayer> <!-- higher layers draw on top of lower layers -->
 ```
-[How to animate your cannon](https://github.com/SmashPhil/Vehicles/wiki/Graphic_Animate)
 
 And that's it! Your cannon is done and you can go in game to see your results. It's important to also test and make sure your cannon is exactly how you want it. Some of these things are just trial and error because the textures can be different sizes requiring different draw sizes or offsets.
