@@ -66,7 +66,6 @@ This part is fairly straight forward, you're going to create the PawnKindDef and
 	<label></label>
 	<defaultFactionType>PlayerColony</defaultFactionType>
 	<aiAvoidCover>false</aiAvoidCover>
-	<destroyGearOnDrop>true</destroyGearOnDrop>
 	<race>VehicleDefName</race> <!-- The defName of your Vehicle ThingDef (down below) goes here -->
 	<backstoryCategories></backstoryCategories>
 	<combatPower></combatPower> <!-- This is used for raids, so keep balance in mind with this one -->
@@ -76,18 +75,18 @@ This part is fairly straight forward, you're going to create the PawnKindDef and
 				<texPath></texPath> <!-- should be same texpath as the buildable -->
                                 <!-- 
                                 I recommend using this custom graphic class, so you can explicitly say what textures
-                                are to be used for each diagonal direction of travel. If you use Graphic_Multi, the vehicle
-                                will use East and West for diagonal travel. The suffixes for the 8 textures are:
+                                are to be used for each diagonal direction of travel. If you use Graphic_Multi, the 
+                                vehicle will use East and West for diagonal travel. The suffixes for the 8 textures are:
                                 _north, _east, _south, _west, _northEast, _southEast, _southWest, _northWest. It is also 
                                 important you face the diagonal textures east / west as they will be rotated 45 degrees  
                                 in the game. Look at the Tank vehicle for an example.
                                 -->
 				<graphicClass>Vehicles.Graphic_OmniDirectional</graphicClass>
 				<drawSize></drawSize>
-				<shaderType>CutoutComplex</shaderType>
+				<shaderType></shaderType>
 				<color></color> <!-- Vehicles can have masks -->
 				<shadowData>
-					<volume>(0.4,0.1,0.4)</volume>
+					<volume></volume>
 				</shadowData>
 			</bodyGraphicData>
 		</li>
@@ -95,7 +94,7 @@ This part is fairly straight forward, you're going to create the PawnKindDef and
 </PawnKindDef>
 
 <BodyPartDef>
-	<defName>test_Body</defName>
+	<defName></defName>
 	<label></label>
 	<hitPoints></hitPoints>
 	<skinCovered>false</skinCovered>
@@ -104,12 +103,12 @@ This part is fairly straight forward, you're going to create the PawnKindDef and
 	<alive>false</alive>
 	<frostbiteVulnerability>0.01</frostbiteVulnerability> <!-- required to have some frostbite vulnerability -->
 	<tags>
-		<li>MovingLimbCore</li>
+		<li></li>
 	</tags>
 </BodyPartDef>
 
 <BodyDef>
-	<defName>test_Body</defName>
+	<defName></defName>
 	<label></label>
 	<corePart>
 		<def></def>
