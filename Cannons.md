@@ -159,6 +159,13 @@ This is important to know because the CannonHandler **is** the cannon. This righ
 <aimPieOffset>(0,0)</aimPieOffset>
 <!-- draw layer for rendering cannons in a specific order. Important for cannons that overlap or are attached to another cannon -->
 <drawLayer>1</drawLayer> <!-- higher layers draw on top of lower layers -->
+
+<!-- Similar to a uniqueId, give your cannon a unique name. Do not reuse the name -->
+<key></key>
+
+<!-- put the key of the parent cannon you are attaching it to (shares rotation / rendering) -->
+<parentKey></parentKey>
+
 ```
 
 And that's it! Your cannon is done and you can go in game to see your results. It's important to also test and make sure your cannon is exactly how you want it. Some of these things are just trial and error because the textures can be different sizes requiring different draw sizes or offsets.
