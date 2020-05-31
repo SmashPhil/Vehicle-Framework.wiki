@@ -10,7 +10,7 @@ To start, you're going to want to make a new XML file and inherit the VehicleBas
 I've pasted below the essentials for what you'll want to include. 
 
 ```xml
-<ThingDef ParentName="VehicleBase">
+<ThingDef ParentName="VehicleBaseBuildable">
         <defName></defName>
         <label></label>
         <description></description>
