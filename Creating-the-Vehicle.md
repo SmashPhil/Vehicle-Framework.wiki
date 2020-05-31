@@ -16,7 +16,7 @@ I've pasted below the essentials for what you'll want to include.
         <description></description>
         <graphicData>
 	        <texPath></texPath>
-	        <graphicClass>Graphic_Single</graphicClass>
+	        <graphicClass></graphicClass>
 	        <drawSize></drawSize>
         </graphicData>
 		
