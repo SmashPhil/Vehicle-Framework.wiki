@@ -112,7 +112,7 @@ The first thing we need to create is the CannonDef, which is a def including the
 </Vehicles.CannonDef>
 ```
 
-Now I know this seems like a lot... but a good portion of these do not need to be included, or are only needed if another field is not used (like ammoAllowed and defaultProjectile). You also only need to do this once for each cannon, so there's also that.
+Now I know this seems like a lot... but a good portion of these do not need to be included, or are only needed if another field is not used (like ammoAllowed and defaultProjectile). You also only need to do this once for each cannon type, so there's also that.
 
 ## Cannon Handler
 The Cannon Handler is what drives the individual cannon's mechanics and firing / cooldown mechanics.   
