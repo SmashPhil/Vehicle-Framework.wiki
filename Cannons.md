@@ -133,26 +133,29 @@ This is important to know because the CannonHandler **is** the cannon. This righ
 <!-- draw size -->
 <cannonTurretDrawSize>(1, 1)</cannonTurretDrawSize>
 
+<!-- Optional -->
 <!-- Base plate's draw size -->
 <baseCannonDrawSize>(1,1)</baseCannonDrawSize>
 <!-- Base plate's offset from vehicle's position -->
 <baseCannonRenderLocation></baseCannonRenderLocation>
+<!-- -------- -->
 
 <!-- keep firing at a target until downed, dead, or destroyed -->
 <targetPersists>true</targetPersists>
 <!-- allow toggle of auto target for hostiles -->
 <autoTargeting>true</autoTargeting>
-<!-- allow manual targeting (adds gizmo if true -->
+<!-- allow manual targeting (adds gizmo if true) -->
 <manualTargeting>false</manualTargeting>
+
 <!-- Cannot fire outside of these angles. [0:360] going counter clockwise -->
 <angleRestricted>(270,90)</angleRestricted>
+<!-- default angle this cannon will spawn with [0:360] -->
+<defaultAngleRotated>0</defaultAngleRotated>
+
 <!-- offset of the aiming pie texture (what shows when warming up to fire) -->
 <aimPieOffset>(0,0)</aimPieOffset>
 <!-- draw layer for rendering cannons in a specific order. Important for cannons that overlap or are attached to another cannon -->
 <drawLayer>1</drawLayer> <!-- higher layers draw on top of lower layers -->
-
-<!-- default angle this cannon will spawn with [0:360] -->
-<defaultAngleRotated>0</defaultAngleRotated>
 ```
 
 And that's it! Your cannon is done and you can go in game to see your results. It's important to also test and make sure your cannon is exactly how you want it. Some of these things are just trial and error because the textures can be different sizes requiring different draw sizes or offsets.
