@@ -1,5 +1,5 @@
   * [Modding Tutorial](https://github.com/SmashPhil/Vehicles/wiki/Vehicle-Modding-Tutorial)
-  * [The Vehicle](https://github.com/SmashPhil/Vehicles/wiki/Creating-the-Vehicle)
+  * [The Vehicle](https://github.com/SmashPhil/Vehicles/wiki/The-Vehicle)
   * [Addons](https://github.com/SmashPhil/Vehicles/wiki/Addons)
     * [Fuel](https://github.com/SmashPhil/Vehicles/wiki/Fueled-Travel)
     * [Upgrades](https://github.com/SmashPhil/Vehicles/wiki/Upgrade-Tree)
