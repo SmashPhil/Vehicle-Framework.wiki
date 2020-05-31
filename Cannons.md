@@ -133,7 +133,7 @@ This is important to know because the CannonHandler **is** the cannon. This righ
 <!-- draw size -->
 <cannonTurretDrawSize>(1, 1)</cannonTurretDrawSize>
 
-<!-- Optional -->
+<!-- Only if there is a base plate -->
 <!-- Base plate's draw size -->
 <baseCannonDrawSize>(1,1)</baseCannonDrawSize>
 <!-- Base plate's offset from vehicle's position -->
