@@ -14,3 +14,4 @@ No. The only reason vehicles are categorized as pawns is so that the Caravan sys
 
 The following pages will go over each step in making a vehicle.
 
+[Next step] (https://github.com/SmashPhil/Vehicles/wiki/The-Vehicle)
