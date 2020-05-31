@@ -39,7 +39,7 @@ the following
 ```
 will draw a rect from (-1,-2) to (-1,2) and anything in the rect will be subject to damage. Here is a picture to illustrate.
 
-![](VehicleTracks.png)
+![test](https://github.com/SmashPhil/Vehicles/blob/master/Textures/VehicleTracks.png)
 
 The result is a set of tiles relative to the vehicle's position that will destroy whatever ThingCategories you listed are under it (triggers every time the vehicle's position changes). The end result is most often the vehicle clearing grass and trees, although you can run over pawns and kill them.
 
