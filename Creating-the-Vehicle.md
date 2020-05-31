@@ -2,7 +2,7 @@ So what makes a vehicle, a **vehicle**.
 
 It all boils down to 3 things. The Buildable, the Vehicle ThingDef, and the Vehicle Pawn.
 
-Before we start I need to point out that in the XML code blocks, anything that is not filled in that is a vehicle specific field (from the comp properties) is mandatory. Whatever values **are** filled in are the default values should you decide to not include that field.
+Before we start I need to point out that in the XML code blocks, anything that is not filled in but is a vehicle specific field (from the comp properties) is mandatory. Whatever values **are** filled in are the default values should you decide to not include that field.
 
 # Buildable
 
