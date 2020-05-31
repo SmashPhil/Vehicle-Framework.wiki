@@ -49,7 +49,7 @@ The first thing we need to create is the CannonDef, which is a def including the
         <!-- number of shells able to store (Either shells / ammo loaded, or bullet capacity like vanilla turrets)-->
 	<magazineCapacity>1</magazineCapacity>
 		
-        <!-- snap cannon's rotation to target or rotate to target -->
+        <!-- snap cannon's rotation to target instantly (if false, cannon rotates towards target)-->
 	<autoSnapTargeting>false</autoSnapTargeting> <!-- true / false -->
         <!-- speed at which the cannon rotates -->
 	<rotationSpeed>0.5</rotationSpeed>
