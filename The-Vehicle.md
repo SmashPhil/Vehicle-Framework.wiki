@@ -287,3 +287,5 @@ Here we will put together the necessary components to make the vehicle pawn work
         </comps>
 </ThingDef>
 ```
+
+[Next Step](https://github.com/SmashPhil/Vehicles/wiki/Addons)
