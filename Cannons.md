@@ -126,10 +126,10 @@ Yes and no. The CompCannons class handles the broad mechanics of every single ca
 This is important to know because the CannonHandler **is** the cannon. This right here is the cannon's class, so when you put this in your upgrade tree or your cannon list in the comp properties, you need to input these values each time.  
 
 ```xml
-<cannonDef>turret50cal</cannonDef>
+<cannonDef></cannonDef>
 
 <!-- Offset from the vehicle's Position -->
-<cannonRenderLocation>(-.43, .38)</cannonRenderLocation>
+<cannonRenderLocation>(0,0)</cannonRenderLocation>
 <!-- Offset from the turrets location. (useful for cannons that need to rotate at a different point (can be done through the texture as well -->
 <cannonRenderOffset>(0, 0)</cannonRenderOffset>
 <!-- draw size -->
@@ -139,7 +139,7 @@ This is important to know because the CannonHandler **is** the cannon. This righ
 <!-- Base plate's draw size -->
 <baseCannonDrawSize>(1,1)</baseCannonDrawSize>
 <!-- Base plate's offset from vehicle's position -->
-<baseCannonRenderLocation></baseCannonRenderLocation>
+<baseCannonRenderLocation>(0,0)</baseCannonRenderLocation>
 <!-- -------- -->
 
 <!-- keep firing at a target until downed, dead, or destroyed -->
@@ -147,10 +147,11 @@ This is important to know because the CannonHandler **is** the cannon. This righ
 <!-- allow toggle of auto target for hostiles -->
 <autoTargeting>true</autoTargeting>
 <!-- allow manual targeting (adds gizmo if true) -->
-<manualTargeting>false</manualTargeting>
+<manualTargeting>true</manualTargeting>
 
 <!-- Cannot fire outside of these angles. [0:360] going counter clockwise -->
-<angleRestricted>(270,90)</angleRestricted>
+<!-- eg. (270,90) will allow the cannon to fire in a 180 degree cone in front of it (or 270 to 90 going clockwise) If value is not included the cannon will be able to rotate 360 degrees, making this optional -->
+<angleRestricted></angleRestricted>
 <!-- default angle this cannon will spawn with [0:360] -->
 <defaultAngleRotated>0</defaultAngleRotated>
 
