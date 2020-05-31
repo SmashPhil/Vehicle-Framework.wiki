@@ -160,9 +160,9 @@ This is important to know because the CannonHandler **is** the cannon. This righ
 <!-- draw layer for rendering cannons in a specific order. Important for cannons that overlap or are attached to another cannon -->
 <drawLayer>1</drawLayer> <!-- higher layers draw on top of lower layers -->
 
+<!-- Only required if cannon is going to have another cannon attached to it, or be attached to another cannon -->
 <!-- Similar to a uniqueId, give your cannon a unique name. Do not reuse the name -->
 <key></key>
-
 <!-- put the key of the parent cannon you are attaching it to (shares rotation / rendering) -->
 <parentKey></parentKey>
 
