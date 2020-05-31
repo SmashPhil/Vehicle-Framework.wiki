@@ -37,4 +37,10 @@ the following
         <second>-1,2</second>
 </trackPoint>
 ```
-will draw a rect from (-1,-2) to (-1,2) and anything in the rect will be subject to damage. Here is a [picture](https://imgur.com/a/tFZ7fps) to illustrate.
+will draw a rect from (-1,-2) to (-1,2) and anything in the rect will be subject to damage. Here is a picture to illustrate.
+
+![Illustration](https://imgur.com/a/tFZ7fps)
+
+The result is a set of tiles relative to the vehicle's position that will destroy whatever ThingCategories you listed are under it (triggers every time the vehicle's position changes). The end result is most often the vehicle clearing grass and trees, although you can run over pawns and kill them.
+
+This component is subject to further change as I develop more specific vehicle pathing AI and categories to affect.
