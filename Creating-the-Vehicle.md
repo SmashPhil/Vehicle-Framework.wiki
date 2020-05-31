@@ -11,7 +11,7 @@ I've pasted below the essentials for what you'll want to include.
 
 ```xml
 <ThingDef ParentName="VehicleBase">
-        <defName>testVehicleDefName</defName>
+        <defName></defName>
         <label></label>
         <description></description>
         <graphicData>
