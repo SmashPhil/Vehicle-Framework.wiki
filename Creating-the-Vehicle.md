@@ -172,23 +172,30 @@ Here we will put together the necessary components to make the vehicle pawn work
 
 	<comps>	
 		<li Class = "Vehicles.CompProperties_Vehicle">
-			<downable>false</downable> <!-- Will down the pawn instead of spawning the buildable -->
-			<movesWhenDowned>false</movesWhenDowned> <!-- wiggles like an animal if downable -->
-			<ticksBetweenRepair>250</ticksBetweenRepair> <!-- How many ticks each repair point takes -->
-                        <nameable>true</nameable> <!-- Prompt / Allow player to name their vehicle -->
+                        <!-- Will down the pawn instead of spawning the buildable -->
+			<downable>false</downable> 
+                        <!-- wiggles like an animal if downable -->
+			<movesWhenDowned>false</movesWhenDowned> 
+                        <!-- How many ticks each repair point takes -->
+			<ticksBetweenRepair>250</ticksBetweenRepair> 
+                        <!-- Prompt / Allow player to name their vehicle -->
+                        <nameable>true</nameable>
                         
                         <!-- Offset the selection brackets for when your vehicle is not exactly centered 
                         eg. the galleon needed this due to the way its texture was set up. A properly aligned
-                        texture makes this not needed.
+                        texture makes this (optional).
                         -->
                         <hitboxOffsetX>0.0</hitboxOffsetX>
 			<hitboxOffsetZ>0.0</hitboxOffsetZ>
+
 
                         <!-- Boats Only -->
                         <wakeMultiplier>1.6</wakeMultiplier> <!-- Size of waves -->
 			<wakeSpeed>1.6</wakeSpeed> <!-- Speed of waves -->
 	         	<riverTraversability>HugeRiver</riverTraversability> <!-- Smallest allowed river -->
                         <fishing>false</fishing> <!-- Fishing capable? true / false -->
+                        <!-- ---------- -->
+
 
                         <!-- Restrictions on Vehicle Movement permissions -->
                         <!-- NotAllowed, DriverNeeded, NoDriverNeeded -->
@@ -216,15 +223,16 @@ Here we will put together the necessary components to make the vehicle pawn work
 			<!-- Base stats -->
 			<armor>1</armor> <!-- Default armor points of vehicle -->
 			<cargoCapacity>200</cargoCapacity> <!-- Carry weight for vehicles -->
-			<visibility></visibility> <!-- weight for being seen when traveling, specific to vehicles -->
+			<visibility>0.5</visibility> <!-- weight for being seen when traveling, specific to vehicles -->
 
-                        <!-- Optional if you want to override these specific default values -->
-                        <!-- Don't include this if you are fine with using the default values -->
+
+                        <!-- Don't include this if you are fine with the default values. They relatively balanced -->
                         <vehicleDamageMultipliers>
                              <meleeDamageMultiplier>0.01</meleeDamageMultiplier>
                              <rangedDamageMultiplier>0.1</rangedDamageMultiplier>
                              <explosiveDamageMultiplier>10</explosiveDamageMultiplier>
                         </vehicleDamageMultipliers>
+
 
                         <!-- Health Labels -->
 			<healthLabel_Healthy>Operational</healthLabel_Healthy>
@@ -240,7 +248,7 @@ Here we will put together the necessary components to make the vehicle pawn work
                         <!-- Targeted by manhunter animals -->
                         <manhunterTargetsVehicle>false</manhunterTargetsVehicle> <!-- true / false -->
 
-                        <!-- Icon displayed in caravan screen -->
+                        <!-- Icon displayed in caravan formation screen -->
                         <iconTexPath>"UI/DefaultVehicleIcon"</iconTexPath>
 
                         <!-- Available roles inside the vehicle. -->
