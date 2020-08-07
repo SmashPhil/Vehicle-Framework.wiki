@@ -37,7 +37,7 @@ I've pasted below the essentials for what you'll want to include.
 		
 	<modExtensions>
 		<li Class="Vehicles.SpawnThingBuilt">
-                        <!-- Vehicle's PawnKindDef
+                        <!-- Vehicle's PawnKindDef -->
 		        <thingToSpawn></thingToSpawn>
                         <!-- Sound to play when building finishes (optional) -->
 		        <soundFinished></soundFinished>
