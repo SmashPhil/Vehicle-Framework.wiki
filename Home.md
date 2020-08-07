@@ -1,1 +1,12 @@
-Welcome to the Vehicles wiki!
+### Welcome to Vehicles
+
+**About Me**  
+Hey, my name is Phil or you can go with Smash Phil, I don't really care either way. I'm currently a Software Developer and aspiring Indie Developer. Creating games is my passion and I've been working on RimWorld mods since July of 2019. I don't take things too seriously with the mods but I like to keep them realistic (but fun). Been programming for about 7 years now but just recently was able to get into my current career. I'm hoping to switch in the distant future to making video games full time. Feedback is always appreciated so if you wanna drop by on our discord channel (link is on the steam workshop page for Vehicles) and give your input, you're more than welcome to! 
+
+**Wiki**  
+Introduction (WIP)
+
+FAQ (WIP)
+
+[Modding Tutorial](https://github.com/SmashPhil/Vehicles/wiki/Vehicle-Modding-Tutorial)
+
