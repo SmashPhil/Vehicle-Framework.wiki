@@ -195,7 +195,17 @@ Here we will put together the necessary components to make the vehicle pawn work
 	         	<riverTraversability>HugeRiver</riverTraversability> <!-- Smallest allowed river -->
                         <fishing>false</fishing> <!-- Fishing capable? true / false -->
                         <!-- ---------- -->
+                        
+                        <!-- Custom damage received from weapon categories (optional) Default: Melee: 1%, Ranged: 10%, Explosive: 1000% -->
+                        <vehicleDamageMultipliers>(0.01, 0.1, 10)</vehicleDamageMultipliers>
 
+                        <!-- Number of colonists allowed to work on the vehicle for the specific job (optional) -->
+                        <!-- input: (job defName, # of max workers) -->
+                        <vehicleJobLimitations>
+                               <li>(UpgradeVehicle,3)</li>
+                               <li>(RepairShip,2)</li>
+                               <li>(LoadUpgradeMaterials,2)</li>
+                        </vehicleJobLimitations>
 
                         <!-- Restrictions on Vehicle Movement permissions -->
                         <!-- NotAllowed, DriverNeeded, NoDriverNeeded -->
@@ -223,16 +233,6 @@ Here we will put together the necessary components to make the vehicle pawn work
 			<!-- Base stats -->
 			<armor>1</armor> <!-- Default armor points of vehicle -->
 			<cargoCapacity>200</cargoCapacity> <!-- Carry weight for vehicles -->
-			<visibility>0.5</visibility> <!-- weight for being seen when traveling, specific to vehicles -->
-
-
-                        <!-- Don't include this if you are fine with the default values. They relatively balanced -->
-                        <vehicleDamageMultipliers>
-                             <meleeDamageMultiplier>0.01</meleeDamageMultiplier>
-                             <rangedDamageMultiplier>0.1</rangedDamageMultiplier>
-                             <explosiveDamageMultiplier>10</explosiveDamageMultiplier>
-                        </vehicleDamageMultipliers>
-
 
                         <!-- Health Labels -->
 			<healthLabel_Healthy>Operational</healthLabel_Healthy>
@@ -240,7 +240,6 @@ Here we will put together the necessary components to make the vehicle pawn work
                         <!-- should never get to these two unless you allow the vehicle to be downed -->
 			<healthLabel_Immobile>Inoperable</healthLabel_Immobile>
 			<healthLabel_Dead>Broken Down</healthLabel_Dead>
-			
 
                         <!-- For those that don't want diagonal rotation when moving diagonally -->
                         <diagonalRotation>true</diagonalRotation> <!-- true / false -->
@@ -249,7 +248,40 @@ Here we will put together the necessary components to make the vehicle pawn work
                         <manhunterTargetsVehicle>false</manhunterTargetsVehicle> <!-- true / false -->
 
                         <!-- Icon displayed in caravan formation screen -->
-                        <iconTexPath>"UI/DefaultVehicleIcon"</iconTexPath>
+                        <iconTexPath>UI/DefaultVehicleIcon</iconTexPath>
+                        <!-- Use Vehicle Thing icon instead of cached texture from iconTexPath -->
+                        <generateThingIcon>true</generateThingIcon>
+
+
+                        <!-- CUSTOM PATHING COSTS -->
+                        <!-- Ex: 
+                             <customCost>
+                                      <key>DefNameGoesHere</key>
+                                      <value>cost goes here</key>
+                             </customCost>
+                        -->
+
+                        <!-- Custom Terrain Costs (key: TerrainDef, value: whole number)-->
+                        <customTerrainCosts></customTerrainCosts>
+
+                        <!-- Custom Thing Costs (key: ThingDef, value: whole number) (currently disabled) -->
+                        <customThingCosts></customThingCosts>
+
+                        <!-- Custom Biome Costs (key: BiomeDef, value: decimals allowed) -->
+                        <customBiomeCosts></customBiomeCosts>
+
+                        <!-- Custom Hill Costs (key: Hilliness, value: decimals allowed) 
+                             Hilliness: {Flat, SmallHills, LargeHills, Mountainous, Impassable} -->
+                        <customHillinessCosts></customHillinessCosts>
+
+                        <!-- Custom Road Costs (key: RoadDef, value: decimals allowed) -->
+                        <customRoadCosts></customRoadCosts>
+
+                        <!-- Winter Pathing cost -->
+                        <winterPathCostMultiplier>1</winterPathCostMultiplier>
+
+                        <!-- World Speed multiplier -->
+                        <worldSpeedMultiplier>1</worldSpeedMultiplier>
 
                         <!-- Available roles inside the vehicle. -->
                         <!-- These are just examples, you'll want to add your own. These are not optional -->	
