@@ -253,7 +253,7 @@ Here we will put together the necessary components to make the vehicle pawn work
                         <generateThingIcon>true</generateThingIcon>
 
 
-                        <!-- CUSTOM PATHING COSTS -->
+                        <!-- CUSTOM PATHING COSTS (ALL ARE OPTIONAL)-->
                         <!-- Ex: 
                              <customCost>
                                       <key>DefNameGoesHere</key>
