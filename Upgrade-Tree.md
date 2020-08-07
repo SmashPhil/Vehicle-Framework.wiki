@@ -182,7 +182,7 @@ Once you've become familiar with what's going on behind the scenes, you can crea
 public class ExampleUpgrade : UpgradeNode
 {
         //You'll want to include your field here for storing the upgrade values
-        public Dictionary<Something, Value> yourFieldHere = new Dictionary<Something, Value>();
+        public Dictionary<SomeGenericClassOrStruct, Value> yourFieldHere = new Dictionary<Something, Value>();
 
         public ExampleUpgrade ()
         {
@@ -220,7 +220,8 @@ public class ExampleUpgrade : UpgradeNode
         public override void ExposeData()
         {
             base.ExposeData();
-            Scribe_Collections.Look(ref cannonsUnlocked, "cannonsUnlocked", LookMode.Deep, LookMode.Deep);
+            //Make sure your LookMode types are accurate...
+            Scribe_Collections.Look(ref yourFieldHere, "yourFieldHere", LookMode.Deep, LookMode.Value);
         }
     }
 ```
