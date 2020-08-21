@@ -146,8 +146,7 @@ Here we will put together the necessary components to make the vehicle pawn work
 	<size></size>
 
 	<race>
-		<thinkTreeMain>VehicleThinkTree_Simple</thinkTreeMain>
-		<thinkTreeConstant>VehicleThinkTree_SimpleConstant</thinkTreeConstant>
+		<thinkTreeMain>Vehicle</thinkTreeMain>
 		<intelligence>ToolUser</intelligence>
 		<fleshType></fleshType> <!-- MetalVehicle, WoodVehicle, SpacerVehicle (only affects damage displayed) -->
 		<needsRest>false</needsRest>
