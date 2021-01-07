@@ -1,1 +1,1 @@
-# FAQ
+**Will there be support for hybrids such as Amphibious Vehicles?**
