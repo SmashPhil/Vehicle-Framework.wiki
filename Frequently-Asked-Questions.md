@@ -1,1 +1,26 @@
-**Will there be support for hybrids such as Amphibious Vehicles?**
+**Will there be support for hybrids such as Amphibious Vehicles?**  
+At this moment, no. But the goal of custom pathing is to allow such a thing to happen. The way RimWorld's pathing is set up is tricky, unless I do cell based pathing and not region based pathing it wouldn't be possible but we'll see. I would like to add such a mechanic.
+
+**Submersible Vehicles?**  
+That'd entail a new comp class and dive mechanics, so maybe later.
+
+**Is carrying and towing Vehicles possible?**  
+No and no.
+
+**Is drunk driving implemented?**  
+Seek help
+
+**Will there be pre-industrial vehicles like carts and wagons?**  
+I'd like to add at least 1 medieval era vehicle like a wagon so I can display how to render pawns outside vehicles (which is a feature I will be adding). I'll have to bug Oskar for the texture otherwise this is something you'll most likely see in add-on mods.
+
+**Unmanned Vehicles**  
+Yea, still needs some work and will also need to be player controlled (apart from cannon targeting).. but yes it's a thing.
+
+**Will there be a playable Vehicular race?**  
+No.
+
+**Will there be man portable vehicles?**  
+Yes. This is what I'd like to do with the rowboat at the very least. I still need to create the mechanics for it though.
+
+**Are there limited traverse angle weapons? (for example only being able to fire forwards)**  
+Yes, in the CannonHandler there is an `angle` field for specifying restricted angles in which the weapon can rotate. I'll also be adding in a mechanic in which the cannon will not allow rotating and only fire at a specific angle (will replace broadside cannons)
