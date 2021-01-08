@@ -24,3 +24,12 @@ Yes. This is what I'd like to do with the rowboat at the very least. I still nee
 
 **Are there limited traverse angle weapons? (for example only being able to fire forwards)**  
 Yes, in the CannonHandler there is an `angle` field for specifying restricted angles in which the weapon can rotate. I'll also be adding in a mechanic in which the cannon will not allow rotating and only fire at a specific angle (will replace broadside cannons)
+
+**Do vehicles have their own health system to specify varying levels of health and armor?**  
+They will soon. During beta#2 I will be creating the health system from scratch so it's more tailored to vehicles and not RimWorld's vanilla health system.
+
+**Can I run over my enemies with my car?**  
+Yes, and I encourage it. It's a lot of fun.
+
+**How does vehicle ammunition work?**  
+Ammunition is pulled from the vehicles inventory. Loading the cargo onto the vehicle will allow it to be picked up by the cannons, so reloading the cannons will directly pull from the inventory.
