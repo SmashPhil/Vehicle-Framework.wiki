@@ -42,3 +42,15 @@ The goal is to have direct explosions cause significantly more damage to the veh
 
 **Will there be exclusive upgrade trees where you pick between 2 upgrades?**  
 Yes, this is implemented currently for the Tank but is able to be expanded upon further for other modders. (Preventing certain branches of the UpgradeTree when a specific upgrade node is applied, picking between 2 cannon upgrades, etc.)
+
+**Do pawns fulfill needs like rest and hunger while inside vehicles?**  
+Yes, both loading into the map and on the world map in caravans.
+
+**Are there electric type vehicles?**  
+Of course. Gotta be environmentally friendly after all.
+
+**CE Compatibility? Multiplayer Compatibility?**  
+Yes to both (upon full release)
+
+**Can standard small arms shoot at aircraft? Will there be a distinction for low flying / high flying aircraft?**  
+I'm still conceptualizing how I'll be doing anti-air defenses so I don't have an answer for that yet. Closest I can give you is that there will indeed by an altitude bar which will affect how likely you are to be shot by specific turrets. I'll likely set some default value for turrets on the ground for something really really low. Pawns shooting with small arms fire is a tougher thing to implement cause there's really no way to target skyfallers... but we'll see.
