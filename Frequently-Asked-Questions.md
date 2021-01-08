@@ -36,3 +36,9 @@ Ammunition is pulled from the vehicles inventory. Loading the cargo onto the veh
 
 **How does damage work for flying vehicles?**  
 On the ground they behave like normal vehicles (whether movement is enabled or not). In the air they will be targetable by surface to air weapons and damage will be applied in the same way as ground vehicles. I still need to design the mechanics for surface to air turrets however.
+
+**How does AoE affect vehicles?**  
+The goal is to have direct explosions cause significantly more damage to the vehicle than an explosion not occurring on top of the vehicle, but this still needs to be changed. As of right now all types of explosions will do the same damage (in terms of whether the shell explodes directly on it or if the explosion radius just touches the vehicle). This however will be changed.
+
+**Will there be exclusive upgrade trees where you pick between 2 upgrades?**  
+Yes, this is implemented currently for the Tank but is able to be expanded upon further for other modders. (Preventing certain branches of the UpgradeTree when a specific upgrade node is applied, picking between 2 cannon upgrades, etc.)
