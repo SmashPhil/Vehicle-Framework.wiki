@@ -33,3 +33,6 @@ Yes, and I encourage it. It's a lot of fun.
 
 **How does vehicle ammunition work?**  
 Ammunition is pulled from the vehicles inventory. Loading the cargo onto the vehicle will allow it to be picked up by the cannons, so reloading the cannons will directly pull from the inventory.
+
+**How does damage work for flying vehicles?**  
+On the ground they behave like normal vehicles (whether movement is enabled or not). In the air they will be targetable by surface to air weapons and damage will be applied in the same way as ground vehicles. I still need to design the mechanics for surface to air turrets however.
