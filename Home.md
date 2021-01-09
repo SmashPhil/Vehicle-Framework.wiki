@@ -9,7 +9,7 @@ Thank you Dr_Zhivago, dninemfive, Jamaican Castle, erdelf, Garthor, and Ibmaian 
 **Wiki**  
 Introduction (WIP)
 
-FAQ (WIP)
+[Frequently Asked Questions](https://github.com/SmashPhil/Vehicles/wiki/Frequently-Asked-Questions)
 
 [Modding Tutorial](https://github.com/SmashPhil/Vehicles/wiki/Vehicle-Modding-Tutorial)
 
