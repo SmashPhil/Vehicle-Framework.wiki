@@ -54,3 +54,13 @@ Yes to both (upon full release)
 
 **Can standard small arms shoot at aircraft? Will there be a distinction for low flying / high flying aircraft?**  
 I'm still conceptualizing how I'll be doing anti-air defenses so I don't have an answer for that yet. Closest I can give you is that there will indeed by an altitude bar which will affect how likely you are to be shot by specific turrets. I'll likely set some default value for turrets on the ground for something really really low. Pawns shooting with small arms fire is a tougher thing to implement cause there's really no way to target skyfallers... but we'll see.
+
+**Will there be upgrades for visual modifications?**  
+Yes, alongside other upgrades, the base upgrade node class will have an option to add a texture that will be layered with the vehicle when rendered. This still needs to be implemented however.
+
+**Will there be native multi-turret support?**  
+Yes, you can add unlimited number of cannons to your vehicle
+
+**What will happen to my pawns inside the vehicle when it's destroyed?**  
+When the health system is implemented, there will be corresponding seat "parts" that represent where the pawn is. That pawn will take damage when the seat takes damage. Your pawn will be dead long before the vehicle ends up destroyed, I promise you that.
+
