@@ -64,3 +64,5 @@ Yes, you can add unlimited number of cannons to your vehicle
 **What will happen to my pawns inside the vehicle when it's destroyed?**  
 When the health system is implemented, there will be corresponding seat "parts" that represent where the pawn is. That pawn will take damage when the seat takes damage. Your pawn will be dead long before the vehicle ends up destroyed, I promise you that.
 
+**Will other Factions make use of Vehicles?**
+Yes, vehicles will show up in all kinds of areas including raids, trade caravans, and base defenses.
