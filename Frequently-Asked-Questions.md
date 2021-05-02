@@ -1,32 +1,23 @@
 **Will there be support for hybrids such as Amphibious Vehicles?**  
-At this moment, no. But the goal of custom pathing is to allow such a thing to happen. The way RimWorld's pathing is set up is tricky, unless I do cell based pathing and not region based pathing it wouldn't be possible but we'll see. I would like to add such a mechanic.
+At this moment, no. But the goal of custom pathing is to allow such a thing to happen. The way RimWorld's pathing is set up is tricky, and I do plan on adding layered regions that are specific to each vehicle so this is quite possible. For now, you will have to wait.
 
 **Submersible Vehicles?**  
-That'd entail a new comp class and dive mechanics, so maybe later.
+That'd entail a new comp class and dive mechanics, so maybe later... or you can ask someone else to do it.
 
 **Is carrying and towing Vehicles possible?**  
 No and no.
 
-**Is drunk driving implemented?**  
-Seek help
-
-**Will there be pre-industrial vehicles like carts and wagons?**  
-I'd like to add at least 1 medieval era vehicle like a wagon so I can display how to render pawns outside vehicles (which is a feature I will be adding). I'll have to bug Oskar for the texture otherwise this is something you'll most likely see in add-on mods.
+**When will this mod be released? Is there a timeline, estimate, roadmap, etc.**  
+No. I do not give any estimates for when the mod will be finished or close to finishing.  I don't like the pressure from people constantly asking about when to expect it to be done.  I work on this in my free time and I'll get to it when I can.  It's not like I'm paid for this or anything either :)
 
 **Unmanned Vehicles**  
-Yea, still needs some work and will also need to be player controlled (apart from cannon targeting).. but yes it's a thing.
-
-**Will there be a playable Vehicular race?**  
-No.
+Yes, it still needs some work and will also need to be player controlled (apart from cannon targeting).. but yes it's a thing.
 
 **Will there be man portable vehicles?**  
 Yes. This is what I'd like to do with the rowboat at the very least. I still need to create the mechanics for it though.
 
 **Are there limited traverse angle weapons? (for example only being able to fire forwards)**  
 Yes, in the CannonHandler there is an `angle` field for specifying restricted angles in which the weapon can rotate. I'll also be adding in a mechanic in which the cannon will not allow rotating and only fire at a specific angle (will replace broadside cannons)
-
-**Do vehicles have their own health system to specify varying levels of health and armor?**  
-They will soon. During beta#2 I will be creating the health system from scratch so it's more tailored to vehicles and not RimWorld's vanilla health system.
 
 **Can I run over my enemies with my car?**  
 Yes, and I encourage it. It's a lot of fun.
@@ -35,10 +26,10 @@ Yes, and I encourage it. It's a lot of fun.
 Ammunition is pulled from the vehicles inventory. Loading the cargo onto the vehicle will allow it to be picked up by the cannons, so reloading the cannons will directly pull from the inventory.
 
 **How does damage work for flying vehicles?**  
-On the ground they behave like normal vehicles (whether movement is enabled or not). In the air they will be targetable by surface to air weapons and damage will be applied in the same way as ground vehicles. I still need to design the mechanics for surface to air turrets however.
+On the ground they behave like normal vehicles (whether movement is enabled or not). In the air they will be targetable by surface to air weapons and damage will be applied in the same way as ground vehicles. 
 
 **How does AoE affect vehicles?**  
-The goal is to have direct explosions cause significantly more damage to the vehicle than an explosion not occurring on top of the vehicle, but this still needs to be changed. As of right now all types of explosions will do the same damage (in terms of whether the shell explodes directly on it or if the explosion radius just touches the vehicle). This however will be changed.
+The goal is to have direct explosions cause significantly more damage to the vehicle than an explosion not occurring on top of the vehicle, but this still needs to be changed. As of right now all types of explosions will do the same damage (in terms of whether the shell explodes directly on it or if the explosion radius just touches the vehicle). 
 
 **Will there be exclusive upgrade trees where you pick between 2 upgrades?**  
 Yes, this is implemented currently for the Tank but is able to be expanded upon further for other modders. (Preventing certain branches of the UpgradeTree when a specific upgrade node is applied, picking between 2 cannon upgrades, etc.)
