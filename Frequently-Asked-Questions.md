@@ -1,3 +1,6 @@
+**When will this mod be released? Is there a timeline, estimate, roadmap, etc.**  
+No. I do not give any estimates for when the mod will be finished or close to finishing.  I don't like the pressure from people constantly asking about when to expect it to be done.  I work on this in my free time and I'll get to it when I can.  It's not like I'm paid for this or anything either :)
+
 **Will there be support for hybrids such as Amphibious Vehicles?**  
 At this moment, no. But the goal of custom pathing is to allow such a thing to happen. The way RimWorld's pathing is set up is tricky, and I do plan on adding layered regions that are specific to each vehicle so this is quite possible. For now, you will have to wait.
 
@@ -6,9 +9,6 @@ That'd entail a new comp class and dive mechanics, so maybe later... or you can 
 
 **Is carrying and towing Vehicles possible?**  
 No and no.
-
-**When will this mod be released? Is there a timeline, estimate, roadmap, etc.**  
-No. I do not give any estimates for when the mod will be finished or close to finishing.  I don't like the pressure from people constantly asking about when to expect it to be done.  I work on this in my free time and I'll get to it when I can.  It's not like I'm paid for this or anything either :)
 
 **Unmanned Vehicles**  
 Yes, it still needs some work and will also need to be player controlled (apart from cannon targeting).. but yes it's a thing.
