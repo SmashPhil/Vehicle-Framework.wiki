@@ -7,6 +7,9 @@ Yes, right now regions are only broken down into Sea based pathing and Land base
 **Submersible Vehicles?**  
 That'd entail a new comp class and dive mechanics, so maybe later... or you can ask someone else to do it.
 
+**Trains?**
+No, I will not be implementing trains at this time. This is a highly requested so maybe in the future I will add some but for the initial release there will not be trains.
+
 **Is carrying and towing Vehicles possible?**  
 No and no.
 
