@@ -10,6 +10,9 @@ That'd entail a new comp class and dive mechanics, so maybe later... or you can 
 **Trains?**  
 No, I will not be implementing trains at this time. This is a highly requested feature so maybe in the future I will add some but for the initial release there will not be trains.
 
+**Will shuttles be able to fight on the world map (aka dogfights)?**  
+No, I will not be implementing combat for aerial vehicles at this time.
+
 **Is carrying and towing Vehicles possible?**  
 No and no.
 
