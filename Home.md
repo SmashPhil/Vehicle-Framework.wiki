@@ -5,7 +5,7 @@ Hey, my name is Phil or you can go with Smash Phil, I don't really care either w
 Vehicles is 100% made by me, but I appreciate the help given to me over the many months this has been in development. It would have taken much much longer to create without the quick answers to certain development-halting issues.
 
 **Credit**  
-Thank you Dr_Zhivago, dninemfive, Jamaican Castle, erdelf, Garthor, Telefonmast, Karim, and Ibmaian for the help.
+Thank you Dr_Zhivago, dninemfive, Jamaican Castle, erdelf, Garthor, Telefonmast, Karim, and Ibmaian for the help and feedback.
 
 88 Flak 36 Artwork by Erin
 Vehicle and UI Artwork by Oskar Potocki
