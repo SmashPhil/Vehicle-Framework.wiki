@@ -13,7 +13,7 @@ No, I will not be implementing trains at this time. This is a highly requested f
 **Will shuttles be able to fight on the world map (aka dogfights)?**  
 No, I will not be implementing combat for aerial vehicles at this time.
 
-**Can Pawns shoot their weapons from vehicles?**
+**Can Pawns shoot their weapons from vehicles?**  
 No. I'm not interested with adding this right now.
 
 **Is carrying and towing Vehicles possible?**  
