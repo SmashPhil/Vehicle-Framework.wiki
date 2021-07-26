@@ -1,5 +1,5 @@
 ### **When will this mod be released? Is there a timeline, estimate, roadmap, etc.**  
-No. I do not give any estimates for when the mod will be finished or close to finishing.  I don't like the pressure from people constantly asking about when to expect it to be done.  I work on this in my free time and I'll get to it when I can.  It's not like I'm paid or anything :)
+No. I do not give estimates for when the mod will be finished.  I don't like the pressure from people constantly asking about when they can expect me to finish.  I work on this in my free time and I'll get to it when I can.  It's not like I'm paid or anything :)
 
 ### **Does the Vehicle Framework have ________ feature?**  
 I don't know... you tell me. I have a beta out there. Give it a download and see for yourself. If I answered every single question of this type, I'd never have time to work on it.
@@ -40,7 +40,7 @@ Yes, and I encourage it. It's a lot of fun.
 ### **How does vehicle ammunition work?**  
 Ammunition is pulled from the vehicles inventory. Loading the cargo onto the vehicle will allow it to be picked up by the turrets, so reloading the turrets will directly pull from the inventory.
 
-### **How does damage work for flying vehicles?**  
+### **How does damage work for Aerial Vehicles?**  
 On the ground they behave like normal vehicles (whether movement is enabled or not). In the air they will be targetable by surface to air weapons and damage will be applied in the same way as ground vehicles. If your vehicle's health does not allow for flight it will start to descend. If it falls below a certain altitude it initiates a crash landing event on the world map.  Colonists inside vehicles can also take damage so be mindful of flying too close to enemy settlements.
 
 ### **How does AoE affect vehicles?**  
