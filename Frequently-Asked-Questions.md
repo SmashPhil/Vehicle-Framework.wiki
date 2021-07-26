@@ -1,29 +1,33 @@
 **When will this mod be released? Is there a timeline, estimate, roadmap, etc.**  
-No. I do not give any estimates for when the mod will be finished or close to finishing.  I don't like the pressure from people constantly asking about when to expect it to be done.  I work on this in my free time and I'll get to it when I can.  It's not like I'm paid for this or anything either :)
+No. I do not give any estimates for when the mod will be finished or close to finishing.  I don't like the pressure from people constantly asking about when to expect it to be done.  I work on this in my free time and I'll get to it when I can.  It's not like I'm paid or anything :)
 
-**Will there be support for hybrids such as Amphibious Vehicles?**  
-Yes, right now regions are only broken down into Sea based pathing and Land based pathing (even though you can modify path costs for each individual vehicle). Soon I will be creating multi-layered regions so that each vehicle can have their own impassable tiles (such as amphibious vehicles).
+**Does the Vehicle Framework have ________ feature?**  
+I don't know... you tell me. I have a beta out there. Give it a download and see for yourself. If I answered every single question of this type, I'd never have time to work on it :)
 
-**Submersible Vehicles?**  
-That'd entail a new comp class and dive mechanics, so maybe later... or you can ask someone else to do it.
+**Can vehicles move around? Can I take them on caravans?**  
+Yes. That's the whole point of the framework. If it were just a reskin of transport pods like SRTS, or weird looking pawns like the recent vehicle mods, I wouldn't be hyping it up as much :)
+
+**Will other Factions make use of Vehicles?**  
+Yes, vehicles will show up in all kinds of areas including raids, trade caravans, and base defenses. This is the last thing that will be implemented but vehicle generation for AI has already been completed and AI behavior for turrets is also already done. 
+
+Vehicles will not have their own unique raids or traders. They will be injected into existing incidents to replace overwhelming numbers (helps reduce lag) and give a bit more variety to the game.  The part that needs to be done is how the vehicles will path, what priorities they will have, and how the raiders' AI should be changed for ground troops.  Injecting vehicles into pawn generation for raids and how to spawn them has already been completed.
 
 **Trains?**  
-No, I will not be implementing trains at this time. This is a highly requested feature so maybe in the future I will add some but for the initial release there will not be trains.
+I won't be implementing trains at this time. This is a highly requested feature so maybe in the future I will add some but for the initial release there will not be trains.
 
 **Will shuttles be able to fight on the world map (aka dogfights)?**  
-No, I will not be implementing combat for aerial vehicles at this time.
+Not at this time. It's a feature I'd love to add eventually but it's too much work and too niche for the framework's initial release. Someday though!
 
+**Will shuttles be able to bomb like in SRTS?**  
+Yes, they will be able to perform strafing runs as well.  Same rules apply between SRTS bomb runs and the bomb runs I plan to remake in the 
 **Can Pawns shoot their weapons from vehicles?**  
-No. I'm not interested with adding this right now.
+No. And I'm not interested in adding this right now.  It's not as easy to implement as you'd think without it looking really weird.
 
-**Is carrying and towing Vehicles possible?**  
-No and no.
+**Is carrying and towing vehicles possible?**  
+Yes and no. Vehicles interacting with other vehicles like towing is not something that could be done in RimWorld without it looking really off due to the perspective.  Carrying them on the _World Map_ however (like the rowboat) is something I'd like to implement someday. It's low priority so look out for it in the update logs.
 
 **Unmanned Vehicles**  
 Yes, although "unmanned" and "AI controlled" are not the same. Unmanned vehicles will be **player** controlled but won't require colonists to fill up certain roles in order to drive.
-
-**Will there be man portable vehicles?**  
-Yes. This is what I'd like to do with the rowboat at the very least. I still need to create the mechanics for it though.
 
 **Are there limited traverse angle weapons? (for example only being able to fire forwards)**  
 Yes, for vehicle turrets there is an `angle` field for specifying restricted angles in which the weapon can rotate. On top of this you can also set your turret to "static" which will not allow targeting and just fire off the turret in whatever direction it is pointed in (you can set the default angle of which it is pointing relative to North).  
@@ -48,9 +52,6 @@ Yes, this is implemented currently for the Tank but is able to be expanded upon 
 **Do pawns fulfill needs like rest and hunger while inside vehicles?**  
 Yes for both in local maps and on the world map.
 
-**Are there electric type vehicles?**  
-Of course. Gotta be environmentally friendly after all.
-
 **CE Compatibility? Multiplayer Compatibility?**  
 I intend to make this mod CE compatible before I release it. Multiplayer is another story entirely since this is such a big project and I just know there will be tons of potential areas in the code that could cause dsyncs.. but I will look into it. 
 
@@ -61,12 +62,7 @@ I'm still conceptualizing how I'll be doing anti-air defenses so I don't have an
 Yes, alongside other upgrades, the base upgrade node class will have an option to add a texture that will be layered with the vehicle when rendered.
 
 **Will there be native multi-turret support?**  
-Yes, you can add an unlimited number of turrets to your vehicle
+Yes, you can add an unlimited number of turrets to your vehicle (as a modder). As a player you're restricted to whatever turrets are available for that vehicle.
 
 **What will happen to my pawns inside the vehicle when it's destroyed?**  
 There are "roles" for each vehicle that represent where the pawn is and what their job is. That pawn will take damage when the seat takes damage. Your pawn will be dead long before the vehicle ends up destroyed, I promise you that. If for some reason they are still alive and the vehicle's health for the main Body reaches 0, the entire vehicle will disintegrate into a fraction of the materials it cost to build it. (All surviving pawns, corpses, and inventory items will be ejected just before this happens) 
-
-**Will other Factions make use of Vehicles?**  
-Yes, vehicles will show up in all kinds of areas including raids, trade caravans, and base defenses. This is the last thing that will be implemented but vehicle generation for AI has already been completed and AI behavior for turrets is also already done. 
-
-Vehicles will not have their own unique raids or traders. They will be injected into existing incidents to replace overwhelming numbers (helps reduce lag) and give a bit more variety to the game.  The part that needs to be done is how the vehicles will path, what priorities they will have, and how the raiders' AI should be changed for ground troops.  Injecting vehicles into pawn generation for raids and how to spawn them has already been completed.
