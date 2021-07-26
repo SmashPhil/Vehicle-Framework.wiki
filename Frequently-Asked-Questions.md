@@ -8,7 +8,7 @@ I don't know... you tell me. I have a beta out there. Give it a download and see
 Yes. That's the whole point of the framework. If it were just a reskin of transport pods like SRTS, or weird looking pawns like the recent vehicle mods, I wouldn't be hyping it up as much :)
 
 ### **Can colonists use vehicles to get around faster on the map?**  
-Not from AI behavior, no. While the vehicles are usable, colonists won't take them into account when deciding if the target is far enough to take a vehicle or to just walk there.  They're mostly for caravan usage or combat.
+Not from AI behavior, no. While the vehicles are usable, colonists won't use them to goto locations quicker (without the player telling them as much).  They're mostly for caravan usage or combat.
 
 ### **Will other Factions make use of Vehicles?**  
 Yes, vehicles will show up in all kinds of areas including raids, trade caravans, and base defenses. This is the last thing that will be implemented but vehicle generation for AI has already been completed and AI behavior for turrets is also already done. 
