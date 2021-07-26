@@ -2,7 +2,7 @@
 No. I do not give any estimates for when the mod will be finished or close to finishing.  I don't like the pressure from people constantly asking about when to expect it to be done.  I work on this in my free time and I'll get to it when I can.  It's not like I'm paid or anything :)
 
 ### **Does the Vehicle Framework have ________ feature?**  
-I don't know... you tell me. I have a beta out there. Give it a download and see for yourself. If I answered every single question of this type, I'd never have time to work on it :)
+I don't know... you tell me. I have a beta out there. Give it a download and see for yourself. If I answered every single question of this type, I'd never have time to work on it.
 
 ### **Can vehicles move around? Can I take them on caravans?**  
 Yes. That's the whole point of the framework. If it were just a reskin of transport pods like SRTS, or weird looking pawns like the recent vehicle mods, I wouldn't be hyping it up as much :)
