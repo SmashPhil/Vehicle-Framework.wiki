@@ -1,5 +1,5 @@
 ### **When will this mod be released? Is there a timeline, estimate, roadmap, etc.**  
-No. I do not give estimates for when the mod will be finished.  I don't like the pressure from people constantly asking about when they can expect me to finish.  I work on this in my free time and I'll get to it when I can.  It's not like I'm paid or anything :)
+No. I do not give estimates for when the mod will be finished.  I don't like the pressure from people constantly asking about when they can expect me to finish.  I work on this in my free time and I'll get to it when I can.  That being said, I'm hoping to release it sometime in November.
 
 ### **Does the Vehicle Framework have ________ feature?**  
 I don't know... you tell me. I have a beta out there. Give it a download and see for yourself. If I answered every single question of this type, I'd never have time to work on it.
