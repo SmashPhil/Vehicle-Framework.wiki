@@ -4,6 +4,9 @@ No. I do not give estimates for when the mod will be finished.  I don't like the
 ### **Does the Vehicle Framework have ________ feature?**  
 I don't know... you tell me. I have a beta out there. Give it a download and see for yourself. If I answered every single question of this type, I'd never have time to work on it.
 
+### **Will the Vehicle Framework have ________ feature?**  
+If it's not on Trello, then likely the answer is no. There are some features which are out of scope for what I want the vehicle framework to do, and other features that are just something I don't want to implement for the amount of work it would take.  That isn't to say they couldn't eventually make it on the todo list, but as far as current plans go: If it's not on trello, it's not planned.
+
 ### **Can vehicles move around? Can I take them on caravans?**  
 Yes. That's the whole point of the framework. If it were just a reskin of transport pods like SRTS, or weird looking pawns like the recent vehicle mods, I wouldn't be hyping it up as much :)
 
