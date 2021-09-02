@@ -25,8 +25,9 @@ I won't be implementing trains at this time. This is a highly requested feature 
 Not at this time. It's a feature I'd love to add eventually but it's too much work and too niche for the framework's initial release. Someday though!
 
 ### **Will shuttles be able to bomb like in SRTS?**  
-Yes, they will be able to perform strafing runs as well.  Same rules apply between SRTS bomb runs and the bomb runs I plan to remake in the 
-**Can Pawns shoot their weapons from vehicles?**  
+Yes, they will be able to perform strafing runs as well.  Same rules apply between SRTS bomb runs and the bomb runs I plan to remake in the framework.
+
+### **Can Pawns shoot their weapons from vehicles?**  
 No. And I'm not interested in adding this right now.  It's not as easy to implement as you'd think without it looking really weird.
 
 ### **Is carrying and towing vehicles possible?**  
