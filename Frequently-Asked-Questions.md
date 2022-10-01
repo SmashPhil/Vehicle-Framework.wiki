@@ -2,21 +2,21 @@
 No. I do not give estimates for when the mod will be finished.  I don't like the pressure from people constantly asking about when they can expect me to finish.  I work on this in my free time and I'll get to it when I can. 
 
 ### **Does the Vehicle Framework have ________ feature? Will the Vehicle Framework have ________ feature?**  
-I don't know... you tell me. I have a beta out there. I also have a google doc for how to make a vehicle, which also lists the various mechanics or features I've added to the framework.  If you don't see it in the beta, it's not on the google doc, and it's not on trello, then you can assume it is not available nor is it planned.
+I don't know... you tell me. You can download and check out the framework :) I also have a [google doc](https://docs.google.com/document/d/1UlM6GxBXs08PYxNYIxL3wJ94MOSRpS2C4V_DQDcHKsQ) for modders, as well as another [google doc](https://docs.google.com/document/d/1YKcmRb5ETLfc7-0K1B00aN864xDK1THL46FdnkdmOfg) for players.  If you don't see it in-game, it's not on the google doc, and it's not on [Trello](https://trello.com/b/n1xic1hh/vehicles), then you can assume it is not available nor is it planned.
 
-### **Will there be ________ vehicle?**
-This is a framework, not a content mod.  I have a beta right now with a few test vehicles, but those will be getting yeeted and deleted once the framework is ready to be published.  So no, there won't be ANY vehicles in the framework.
+### **Why are there no vehicles? Will there be ________ vehicle?**
+This is a framework, not a content mod.  There aren't ANY vehicles in the framework, nor will there be in the future.
 
 ### **Can vehicles move around? Can I take them on caravans?**  
-Of course. That's the whole point of the framework :) If it were just a reskin of transport pods like SRTS, or weird looking pawns like the recent vehicle mods, I wouldn't have put so much effort into it over the last couple years.
+Of course. If it were just a reskin of transport pods like SRTS, or basic pawns like the recent vehicle mods, I wouldn't have put so much effort into it over the last couple years. These are full fledged vehicles with custom mechanics.
 
 ### **Can colonists use vehicles to get around faster on the map?**  
 Not from AI behavior, no. While the vehicles are usable, colonists won't use them to goto locations quicker (without the player telling them as much).  They're mostly for caravan usage or combat.  Will this be implemented in the future? Maybe, we'll have to see.
 
 ### **Will other Factions make use of Vehicles?**  
-Yes, vehicles will show up in all kinds of areas including raids, trade caravans, and base defenses. This is the last thing that will be implemented but vehicle generation for AI has already been completed and AI behavior for turrets is also already done. So **not right now** ... but it is planned.
+Yes, vehicles will show up in all kinds of areas including raids, trade caravans, and base defenses. This is the last thing that will be implemented but vehicle generation for NPCs has already been completed and AI behavior for turrets is also already done. So **not right now** ... but it is planned.
 
-Vehicles will not have their own unique raids or traders. They will be injected into existing incidents to replace overwhelming numbers (helps reduce lag) and give a bit more variety to the game.  The part that needs to be done is how the vehicles will path, what priorities they will have, and how the raiders' AI should be changed for ground troops.  Injecting vehicles into pawn generation for raids and how to spawn them has already been completed, but the AI for how they should attack your base has not.
+Vehicles will not have their own unique raids or traders. They will be injected into existing incidents to replace overwhelming numbers (helps reduce lag) and give a bit more variety to the game.  The part that needs to be done is how the vehicles will path, what priorities they will have, and how the raiders' AI should be changed for ground troops.
 
 ### **Trains?**  
 I won't be implementing trains.  I'm sure it wouldn't be that hard for some other modder to do. I've made the (open) source code fairly accessible to other modders.
@@ -31,7 +31,7 @@ At some point in the future, yes.  After I've finished adding raider / trader AI
 * Missiles for the local and world maps.
 
 ### **Can Pawns shoot their weapons from vehicles?**  
-No. And I'm not interested in adding this right now.  It's not as easy to implement as you'd think considering the AI would also have to take this into account.
+No. And I'm not interested in adding this right now.  It's not as easy to implement properly as you'd think considering the AI would also have to take this into account, rendering on top of the vehicle would look janky, and it would be really difficult to balance.
 
 ### **Unmanned Vehicles**  
 Yes, although "unmanned" and "AI controlled" are not the same. Unmanned vehicles will be **player** controlled but won't require colonists to fill up certain roles in order to drive. You'll still need to give them orders though.
